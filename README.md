@@ -53,8 +53,13 @@ from back-end to front-end.
 
 | Projet | Description | Stack |
 |---|---|---|
+| **FractaLens** | Bibliothèque de génération de fractales (Julia, Mandelbrot, Burning Ship…) en images et GIF animés, avec palettes de couleurs et ligne de commande. Projet d'équipe (SAÉ), principal contributeur.<br><i>Fractal generator library (images and animated GIFs) with colour palettes and a CLI. Team project, main contributor.</i> | Java · Gradle · JUnit |
 | [Analyse des orientations](https://github.com/paul-heroguel/analyse-orientations) | Analyse d'un réseau d'orientations de patients entre médecins, modélisé en graphe : statistiques, recherche de chemins (parcours en largeur), médecins isolés.<br><i>Patient referral network analysis modelled as a graph: statistics, path finding (BFS), isolated nodes.</i> | Java |
 | [SauveTaBouffe](https://github.com/paul-heroguel/Sauve_Ta_Bouffe)<br>[🌐 Démo](https://paul-heroguel.github.io/Sauve_Ta_Bouffe/) | Site anti-gaspillage alimentaire : paniers d'invendus, panier d'achat, réservation avec QR code, suivi des commandes et factures. Version FR/EN, responsive.<br><i>Anti food-waste website: surplus food baskets, cart, booking with QR code, order tracking and invoices. FR/EN, responsive.</i> | HTML · CSS · JavaScript |
+| Tri de photos par visages | Application web qui détecte les visages et range les photos par personne reconnue. Projet perso, développé avec l'aide d'une IA.<br><i>Web app that detects faces and sorts photos by person. Personal project, built with AI assistance.</i> | Python · Flask |
+| Gestion de cabinet médical | Application de gestion de patients, rendez-vous et ordonnances, avec tests et workflow Git en équipe (SAÉ).<br><i>Medical practice management app with tests and a team Git workflow.</i> | Java · JavaFX · JUnit |
+| Blackjack | Jeu de Blackjack en console contre un croupier, modélisé en objet.<br><i>Console Blackjack game against a dealer, object-oriented design.</i> | Java |
+| [Portfolio](https://github.com/paul-heroguel/portfolio)<br>[🌐 Site](https://paul-heroguel.netlify.app) | Code source de mon portfolio : site statique, thème clair/sombre, responsive.<br><i>Source code of my portfolio: static site, light/dark theme, responsive.</i> | HTML · CSS |
 
 ---
 
